@@ -1,0 +1,749 @@
+/* I Only keep unique styles here, animations are in animations.css */
+.navbar-brand { font-weight: bold; }
+.btn { transition: all 0.3s; }
+.btn:hover { transform: translateY(-2px); }
+
+.bg-purple {
+    background-color: #6f42c1 !important;
+    color: white !important;
+}
+
+.bg-teal {
+    background-color: #20c997 !important;
+    color: white !important;
+}
+
+.bg-orange {
+    background-color: #fd7e14 !important;
+    color: white !important;
+}
+
+.card { 
+    border: none; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+.card:hover { transform: translateY(-5px); }
+
+.table-hover tbody tr { transition: background 0.3s; }
+.table-hover tbody tr:hover { background: rgba(0,123,255,0.1); }
+
+.action-btns .btn { margin: 0 3px; }
+.price-tag { font-weight: bold; color: #28a745; }
+
+.form-control:focus { 
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0,123,255,0.25);
+}
+
+.page-title {
+    border-left: 5px solid #007bff;
+    padding-left: 15px;
+    margin-bottom: 30px;
+}
+
+/* Ensure footer stays at bottom */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container.my-4 {
+    flex: 1;
+}
+
+footer {
+    margin-top: auto;
+}
+
+/* Category badge styling */
+.category-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin: 2px;
+}
+
+/* Category-specific colors */
+.category-electronics { background-color: #e3f2fd; color: #1565c0; border: 1px solid #bbdefb; }
+.category-fashion { background-color: #fce4ec; color: #c2185b; border: 1px solid #f8bbd9; }
+.category-home { background-color: #e8f5e8; color: #2e7d32; border: 1px solid #c8e6c9; }
+.category-books { background-color: #fff8e1; color: #ff8f00; border: 1px solid #ffecb3; }
+.category-sports { background-color: #e8eaf6; color: #3949ab; border: 1px solid #c5cae9; }
+.category-health { background-color: #f3e5f5; color: #7b1fa2; border: 1px solid #e1bee7; }
+.category-toys { background-color: #e0f2f1; color: #00695c; border: 1px solid #b2dfdb; }
+.category-automotive { background-color: #fbe9e7; color: #d84315; border: 1px solid #ffccbc; }
+.category-test-empty { background-color: #eceff1; color: #607d8b; border: 1px solid #cfd8dc; }
+
+/* Dropdown styling */
+.category-dropdown {
+    border-left: 4px solid #6f42c1;
+    background-color: #f8f9fa;
+}
+
+/* Stats cards */
+.category-stats {
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 10px;
+    transition: all 0.3s ease;
+}
+.category-stats:hover {
+    transform: scale(1.05);
+}
+
+/* for show page */
+.category-icon-large {
+    transition: transform 0.3s ease;
+}
+.category-icon-large:hover {
+    transform: scale(1.1);
+}
+.border-start.border-primary { border-left-color: #0d6efd !important; }
+.border-start.border-danger { border-left-color: #dc3545 !important; }
+.border-start.border-success { border-left-color: #198754 !important; }
+.border-start.border-warning { border-left-color: #ffc107 !important; }
+.border-start.border-info { border-left-color: #0dcaf0 !important; }
+.border-start.border-purple { border-left-color: #6f42c1 !important; }
+.border-start.border-teal { border-left-color: #20c997 !important; }
+.border-start.border-orange { border-left-color: #fd7e14 !important; }
+
+/* Breadcrumb */
+.breadcrumb {
+    background-color: transparent;
+    padding: 0.75rem 0;
+    margin-bottom: 1rem;
+}
+
+.breadcrumb-item a {
+    text-decoration: none;
+}
+
+/* FIX FOR MODAL Z-INDEX CONFLICTS */
+/* Reset all modal z-index values */
+.modal-backdrop {
+    z-index: 1040 !important;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+}
+
+.modal {
+    z-index: 1050 !important;
+    position: fixed !important;
+}
+
+.modal.show {
+    display: block !important;
+    z-index: 1060 !important;
+}
+
+/* Ensure modal is above dropdowns */
+.modal-open .dropdown-menu {
+    z-index: 1070 !important;
+}
+
+/* Fix for body when modal is open */
+body.modal-open {
+    overflow: hidden;
+    padding-right: 0 !important;
+}
+
+/* Ensure modal content is above backdrop */
+.modal-dialog {
+    z-index: 1060 !important;
+    position: relative !important;
+}
+
+/* Custom popover styling */
+.category-popover {
+    max-width: 320px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    border: 1px solid rgba(0,0,0,0.1);
+}
+
+/* Popover arrow color matching category */
+.category-popover .popover-arrow::before {
+    border-right-color: rgba(0,0,0,0.1);
+}
+
+.category-popover .popover-arrow::after {
+    border-right-color: white;
+}
+
+/* Popover header styling */
+.category-popover .popover-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+    border-radius: 10px 10px 0 0;
+    padding: 0.75rem 1rem;
+    font-weight: 600;
+    color: #212529;
+}
+
+.category-popover .popover-header .fas {
+    font-size: 1.1rem;
+}
+
+/* Popover body styling */
+.category-popover .popover-body {
+    padding: 1rem;
+    background-color: white;
+    border-radius: 0 0 10px 10px;
+}
+
+/* Info cards styling */
+.info-card {
+    padding: 0.75rem;
+    border-radius: 8px;
+    border: 2px solid;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.info-card:hover {
+    transform: translateY(-2px);
+}
+
+.info-card .display-6 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.info-card .text-muted {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Color variations for different categories */
+.bg-primary-light { background-color: rgba(0, 123, 255, 0.1); }
+.bg-danger-light { background-color: rgba(220, 53, 69, 0.1); }
+.bg-success-light { background-color: rgba(40, 167, 69, 0.1); }
+.bg-warning-light { background-color: rgba(255, 193, 7, 0.1); }
+.bg-info-light { background-color: rgba(23, 162, 184, 0.1); }
+.bg-purple-light { background-color: rgba(111, 66, 193, 0.1); }
+.bg-teal-light { background-color: rgba(32, 201, 151, 0.1); }
+.bg-orange-light { background-color: rgba(253, 126, 20, 0.1); }
+.bg-secondary-light { background-color: rgba(108, 117, 125, 0.1); }
+
+/* Button color variations */
+.btn-purple {
+    background-color: #6f42c1;
+    border-color: #6f42c1;
+    color: white;
+}
+
+.btn-purple:hover {
+    background-color: #5a32a3;
+    border-color: #5a32a3;
+    color: white;
+}
+
+.btn-teal {
+    background-color: #20c997;
+    border-color: #20c997;
+    color: white;
+}
+
+.btn-teal:hover {
+    background-color: #1aa179;
+    border-color: #1aa179;
+    color: white;
+}
+
+.btn-orange {
+    background-color: #fd7e14;
+    border-color: #fd7e14;
+    color: white;
+}
+
+.btn-orange:hover {
+    background-color: #e0660d;
+    border-color: #e0660d;
+    color: white;
+}
+
+/* Section labels */
+.section-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: #6c757d;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.25rem;
+}
+
+.description-section {
+    margin: 1rem 0;
+    padding: 0.75rem;
+    background-color: #f8f9fa;
+    border-radius: 6px;
+    border-left: 3px solid #6c757d;
+}
+
+.popover-actions {
+    border-top: 1px solid #dee2e6;
+    padding-top: 1rem;
+}
+
+/* ! From Task 06 Suppliers Styles ! */
+.supplier-card {
+    transition: all 0.3s ease;
+}
+
+.supplier-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.supplier-checkbox:checked + .form-check-label {
+    color: #198754;
+    font-weight: bold;
+}
+
+.profit-calculation .text-success {
+    color: #198754 !important;
+}
+
+.profit-calculation .text-warning {
+    color: #ffc107 !important;
+}
+
+.profit-calculation .text-danger {
+    color: #dc3545 !important;
+}
+
+/* Progress bar styles for supplier cards */
+.progress-bar {
+    border-radius: 4px;
+}
+
+/* From Task 06 */
+/* ===== UPDATED SUPPLIER STYLES ===== */
+
+/* Fix for supplier section - make inputs smaller */
+.supplier-details .input-group-sm {
+    width: 100%;
+    min-width: 120px;
+}
+
+.supplier-details .form-control-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    height: calc(1.5em + 0.5rem + 2px);
+}
+
+/* Make supplier name and email fit in one line with truncation */
+.supplier-item .form-check-label {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 180px;
+    max-width: 220px;
+}
+
+.supplier-name-line {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-bottom: 2px;
+    font-weight: bold;
+    width: 100%;
+}
+
+.supplier-name-line i.fa-truck {
+    flex-shrink: 0;
+    margin-right: 8px;
+}
+
+.supplier-name-text {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: block;
+}
+
+.supplier-email-line {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 100%;
+    font-size: 0.85rem;
+    color: #6c757d;
+}
+
+.supplier-email-line i.fa-envelope {
+    flex-shrink: 0;
+    margin-right: 6px;
+    font-size: 0.8rem;
+}
+
+.supplier-email-text {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: block;
+}
+
+/* Adjust supplier card layout */
+.supplier-item .row.align-items-center {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+}
+
+.supplier-item .col-md-4 {
+    padding-right: 12px;
+    padding-left: 12px;
+    flex: 1;
+    min-width: 0; /* Crucial for text truncation to work */
+}
+
+/* Give more space to supplier info column */
+.supplier-item .col-md-4:first-child {
+    flex: 1.5;
+    min-width: 220px;
+    max-width: 250px;
+}
+
+.supplier-item .col-md-4:not(:first-child) {
+    flex: 1;
+    min-width: 140px;
+}
+
+/* Ensure checkbox and label are properly aligned */
+.supplier-item .form-check {
+    margin-bottom: 0.5rem;
+    width: 100%;
+}
+
+.supplier-item .form-check-input {
+    margin-top: 0.3em;
+    margin-right: 0.75rem;
+    float: left;
+}
+
+/* Make form-check-label container */
+.supplier-item .form-check-label {
+    display: block;
+    overflow: hidden; /* Contain the floated content */
+    width: calc(100% - 30px); /* Account for checkbox width */
+    margin-left: 30px; /* Push content away from checkbox */
+}
+
+/* Hover effect to show full text */
+.supplier-name-line:hover .supplier-name-text,
+.supplier-email-line:hover .supplier-email-text {
+    overflow: visible;
+    white-space: normal;
+    position: relative;
+    z-index: 10;
+    background: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    max-width: 300px;
+}
+
+.supplier-email-line:hover .supplier-email-text {
+    max-width: 350px;
+}
+
+/* Text color classes for icons (not background) */
+.text-purple {
+    color: #6f42c1 !important;
+}
+
+.text-teal {
+    color: #20c997 !important;
+}
+
+.text-orange {
+    color: #fd7e14 !important;
+}
+
+/* If you want to keep using bg- classes for icons, add this: */
+.bg-purple i,
+.bg-teal i,
+.bg-orange i {
+    color: inherit !important;
+}
+
+.supplier-helper-text {
+    font-size: 0.7rem !important;
+    line-height: 1.2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: block;
+    margin-top: 2px;
+    color: #6c757d;
+}
+
+/* Make sure cost price and lead time labels are compact */
+.supplier-details .form-label.small {
+    font-size: 0.8rem !important;
+    margin-bottom: 0.25rem;
+}
+
+.supplier-details .input-group-sm {
+    margin-bottom: 0.25rem;
+}
+
+/* Adjust spacing for edit page specifically */
+.supplier-item .col-md-4:not(:first-child) {
+    padding-top: 0.25rem;
+}
+
+
+/* Supplier list in product details */
+.suppliers-list-small {
+    max-height: 120px;
+    overflow-y: auto;
+    padding-right: 5px;
+}
+
+.supplier-line-small {
+    padding: 2px 4px;
+    border-radius: 3px;
+    transition: background-color 0.2s;
+}
+
+.supplier-line-small:hover {
+    background-color: rgba(255, 193, 7, 0.1);
+}
+
+.supplier-name-small {
+    flex: 1;
+    min-width: 0;
+}
+
+.supplier-name-small small {
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.supplier-details-small small {
+    font-size: 0.75rem;
+    white-space: nowrap;
+}
+
+.supplier-details-small .text-success {
+    font-weight: 500;
+}
+
+.supplier-details-small .text-info {
+    font-weight: 500;
+}
+
+/* Scrollbar styling */
+.suppliers-list-small::-webkit-scrollbar {
+    width: 4px;
+}
+
+.suppliers-list-small::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 2px;
+}
+
+.suppliers-list-small::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 2px;
+}
+
+.suppliers-list-small::-webkit-scrollbar-thumb:hover {
+    background: #aaa;
+}
+
+/* New show category products page - Task 06 */
+.btn-outline-indigo {
+    color: #6610f2;
+    border-color: #6610f2;
+}
+.btn-outline-indigo:hover {
+    background-color: #6610f2;
+    color: white;
+}
+.btn-teal {
+    background-color: #20c997;
+    color: white;
+}
+.btn-teal:hover {
+    background-color: #199d76;
+    color: white;
+}
+.bg-indigo {
+    background-color: #6610f2 !important;
+}
+
+/* Wide popover styles */
+.wide-popover {
+    max-width: 500px !important;
+    min-width: 350px !important;
+}
+
+.wide-popover .popover-body {
+    max-height: 400px;
+    overflow-y: auto;
+    padding: 15px;
+}
+
+.wide-popover .popover-body br {
+    display: block;
+    content: "";
+    margin-bottom: 3px;
+}
+
+.wide-popover .popover-body .popover-item {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-bottom: 5px;
+    padding: 2px 0;
+}
+
+/* Make sure each item stays on one line */
+.popover {
+    max-width: none !important;
+}
+
+.popover-body {
+    white-space: normal;
+    word-wrap: break-word;
+}
+
+/* Specific style for wide popover items */
+.wide-popover .popover-body {
+    white-space: nowrap;
+    overflow-x: auto;
+}
+
+.supplier-helper-text {
+    font-size: 0.8rem;
+}
+
+/* ! From Task 07 */
+/* Task Cards Styling */
+.task-card {
+    transition: all 0.3s ease;
+    border-width: 2px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.task-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.task-number {
+    width: 40px;
+    height: 40px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.task-icon {
+    width: 70px;
+    height: 70px;
+    background: rgba(0,0,0,0.05);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.auth-icon {
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(135deg, rgba(220,53,69,0.1) 0%, rgba(220,53,69,0.2) 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+/* Pulse animation for current task */
+@keyframes taskPulse {
+    0% { box-shadow: 0 0 0 0 rgba(220, 53, 69, 0.7); }
+    70% { box-shadow: 0 0 0 10px rgba(220, 53, 69, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(220, 53, 69, 0); }
+}
+
+.pulse-animation {
+    animation: taskPulse 2s infinite;
+}
+
+/* Dashboard Styles */
+.hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.category-chart .progress {
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    border-radius: 5px;
+}
+
+/* FORCE DROPDOWNS ABOVE EVERYTHING - EMERGENCY FIX */
+.navbar .dropdown-menu {
+    z-index: 99999 !important;
+    position: absolute !important;
+}
+
+/* Ensure dropdown parent containers don't clip */
+.navbar .dropdown {
+    position: static !important;
+    z-index: 100000 !important;
+}
+
+/* Kill any conflicting z-index from Bootstrap */
+[class*="z-"] {
+    z-index: auto !important;
+}
+
+/* Specific override for auth pages */
+.auth-wrapper * {
+    z-index: auto !important;
+}
+
+.auth-card {
+    z-index: 1 !important;
+    position: relative !important;
+}
+
+/* Ensure nothing covers dropdowns */
+body > *:not(.navbar):not(.dropdown-menu) {
+    z-index: 1 !important;
+    position: relative !important;
+}
